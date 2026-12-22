@@ -11,6 +11,6 @@
     "q4": "node Question-04/onlineShopping.js"
   },
   "dependencies": {
-    "mongodb": "^6.10.0"
+    "mongodb": "^7.10.1"
   }
 }
